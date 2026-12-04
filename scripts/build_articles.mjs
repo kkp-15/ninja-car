@@ -344,6 +344,7 @@ ${faq.map(([q, a]) => `  <details><summary>${esc(q)}</summary><p>${esc(a)}</p></
   for (var i = 0; i < slots.length; i++) { try { (adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {} }
 })();
 </script>
+<script src="/af-track.js" defer></script>
 </body>
 </html>
 `;
